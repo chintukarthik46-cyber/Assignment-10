@@ -1,0 +1,25 @@
+{
+  "contacts": [
+    {
+      "id": "45f5",
+      "name": "Hero",
+      "email": "Hero@gmail.com",
+      "phone": "9014817776",
+      "photo": "https://c8.alamy.com/comp/2PWERD5/student-avatar-illustration-simple-cartoon-user-portrait-user-profile-icon-youth-avatar-vector-illustration-2PWERD5.jpg",
+      "company": "Hero's",
+      "designation": "CEO",
+      "group": "CEO"
+    },
+    {
+      "id": "21fa",
+      "name": "Varun",
+      "email": "varun1@gmail.com",
+      "phone": "7799091504",
+      "photo": "https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-user-profile-avatar-png-image_10211467.png",
+      "company": "Hero's",
+      "designation": "Software",
+      "group": "TL"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
